@@ -37,8 +37,8 @@ UART_Transmitter_Receiver/
 ├── docs/
 │   └── images/
 │       ├── uart-architecture.svg
-│       ├── uart-waveform-overview.png
-│       └── simulation-results.webp
+│       ├── uart-waveform-overview.svg
+│       └── simulation-results.svg
 ├── run_simulation.sh
 └── README.md
 ```
@@ -95,11 +95,11 @@ The captured simulation output reports **9 tests passed and 0 failed**. The scre
 
 ### Simulation output
 
-![Simulation test results](docs/images/simulation-results.webp)
+![Simulation test results](docs/images/simulation-results.svg)
 
 ### UART waveform
 
-![UART waveform overview](docs/images/uart-waveform-overview.png)
+![UART waveform overview](docs/images/uart-waveform-overview.svg)
 
 ## Timing parameter
 
