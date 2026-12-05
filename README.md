@@ -95,11 +95,11 @@ The captured simulation output reports **9 tests passed and 0 failed**. The scre
 
 ### Simulation output
 
-![Simulation test results](docs/images/simulation-results.svg)
+![UART Simulation Terminal Output](docs/images/simulation-terminal.jpg)
 
 ### UART waveform
 
-![UART waveform overview](docs/images/uart-waveform-overview.svg)
+![GTKWave UART Waveform](docs/images/gtkwave-waveform.jpg)
 
 ## Timing parameter
 
